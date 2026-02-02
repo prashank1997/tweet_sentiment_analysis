@@ -1,0 +1,1 @@
+Tweet Sentiment Analysis is a project developed to tell weather a tweet is positive or negative using Machine Learning.
